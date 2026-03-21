@@ -1,5 +1,18 @@
 ## Hi there 👋
 
+I’m currently working on a small differential drive robot with a camera turret and different sensors. The project includes:
+  - a URDF description, which can be compiled from `xacro` files [see here](https://github.com/achimvp/diff_drive_robot_with_camera)
+  - support for Gazebo simulation
+  - code for an Arduino to interface the hardware [see here](https://github.com/achimvp/ros_arduino_bridge)
+  - ROS2 integration of the sensors, and motors
+
+However I’m looking for help with the project especially with the following points:
+  - simulation in Isaac Sim
+  - simulation in MuJoCo
+  - RL in simulation
+  - extension of hardware capabilities e.g. integration of addition sensor, a gripper, ...
+
+
 <!--
 **achimvp/achimvp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
